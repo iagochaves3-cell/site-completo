@@ -1,0 +1,77 @@
+{
+ "prescricao": {
+  "arquivo": "prescricao.jpg",
+  "cor": "#121619",
+  "bytes": 23188
+ },
+ "reidratacao-pediatrica": {
+  "arquivo": "reidratacao-pediatrica.jpg",
+  "cor": "#161e20",
+  "bytes": 23230
+ },
+ "portal": {
+  "arquivo": "portal.jpg",
+  "cor": "#161815",
+  "bytes": 26705
+ },
+ "catalogo-farmacologico-anvisa": {
+  "arquivo": "catalogo-farmacologico-anvisa.jpg",
+  "cor": "#909397",
+  "bytes": 52772
+ },
+ "catalogo-pediatrico": {
+  "arquivo": "catalogo-pediatrico.jpg",
+  "cor": "#141318",
+  "bytes": 33334
+ },
+ "prescricao-pediatrica-segura": {
+  "arquivo": "prescricao-pediatrica-segura.jpg",
+  "cor": "#262e2d",
+  "bytes": 38488
+ },
+ "receitapediago": {
+  "arquivo": "receitapediago.jpg",
+  "cor": "#303234",
+  "bytes": 53835
+ },
+ "infusao-bic": {
+  "arquivo": "infusao-bic.jpg",
+  "cor": "#1a1b1d",
+  "bytes": 28214
+ },
+ "dx-pediatricos-392": {
+  "arquivo": "dx-pediatricos-392.jpg",
+  "cor": "#1b2221",
+  "bytes": 53746
+ },
+ "catalogo-diagnosticos": {
+  "arquivo": "catalogo-diagnosticos.jpg",
+  "cor": "#121119",
+  "bytes": 22306
+ },
+ "anamnese-pediatrica": {
+  "arquivo": "anamnese-pediatrica.jpg",
+  "cor": "#1d1e23",
+  "bytes": 28870
+ },
+ "emergencias-terapeutica": {
+  "arquivo": "emergencias-terapeutica.jpg",
+  "cor": "#1c1817",
+  "bytes": 32361
+ },
+ "infoswb": {
+  "arquivo": "infoswb.jpg",
+  "cor": "#161b14",
+  "bytes": 34551
+ },
+ "orientacoes-aos-pais": {
+  "arquivo": "orientacoes-aos-pais.jpg",
+  "cor": "#182132",
+  "bytes": 31302
+ },
+ "sitegpts-30": {
+  "arquivo": "sitegpts-30.jpg",
+  "cor": "#1a1e23",
+  "bytes": 36787
+ }
+}
