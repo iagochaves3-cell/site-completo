@@ -98,5 +98,10 @@
   "arquivo": "soroterapia-completa.jpg",
   "cor": "#131315",
   "bytes": 26367
+ },
+ "ventilacao": {
+  "arquivo": "ventilacao.jpg",
+  "cor": "#1a150e",
+  "bytes": 36134
  }
 }
