@@ -103,5 +103,10 @@
   "arquivo": "ventilacao.jpg",
   "cor": "#1a150e",
   "bytes": 36134
+ },
+ "neonatologia": {
+  "arquivo": "neonatologia.jpg",
+  "cor": "#afb8bf",
+  "bytes": 41933
  }
 }
