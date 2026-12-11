@@ -83,5 +83,15 @@
   "arquivo": "soroterapia.jpg",
   "cor": "#12181f",
   "bytes": 31800
+ },
+ "escores": {
+  "arquivo": "escores.jpg",
+  "cor": "#13251d",
+  "bytes": 37061
+ },
+ "relatorios": {
+  "arquivo": "relatorios.jpg",
+  "cor": "#4a4a4a",
+  "bytes": 27950
  }
 }
