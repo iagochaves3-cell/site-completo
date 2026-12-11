@@ -76,8 +76,8 @@
  },
  "parada": {
   "arquivo": "parada.jpg",
-  "cor": "#19191c",
-  "bytes": 40286
+  "cor": "#0b0d11",
+  "bytes": 5173
  },
  "soroterapia": {
   "arquivo": "soroterapia.jpg",
@@ -93,5 +93,10 @@
   "arquivo": "relatorios.jpg",
   "cor": "#191919",
   "bytes": 25873
+ },
+ "soroterapia-completa": {
+  "arquivo": "soroterapia-completa.jpg",
+  "cor": "#131315",
+  "bytes": 26367
  }
 }
