@@ -178,16 +178,16 @@ h1 em{font-style:normal;color:var(--mut)}
 .cap-corpo{min-width:0}
 .cap-kicker{
   font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;color:var(--mut);
-  margin-bottom:8px;
+  margin-bottom:10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
 }
+.cap-kicker span{color:var(--dim);opacity:.7}
 .cap-corpo h2{
-  margin:0 0 9px;font-size:clamp(21px,3.4vw,44px);line-height:1.02;
-  letter-spacing:-.045em;font-weight:800;text-transform:uppercase;
+  margin:0 0 8px;font-size:clamp(24px,4vw,52px);line-height:.98;
+  letter-spacing:-.05em;font-weight:800;text-transform:uppercase;
 }
-.cap-corpo p{margin:0;color:var(--mut);font-size:clamp(12.5px,1.25vw,15px);
-  max-width:64ch;line-height:1.55}
-.cap-frase{
-  margin-top:10px;font-size:clamp(12px,1.2vw,14px);color:var(--dim);font-style:italic;
+.cap-sub{
+  margin:0;color:var(--mut);font-size:clamp(13px,1.35vw,16.5px);
+  max-width:46ch;line-height:1.45;
 }
 .cap-acao{
   display:flex;align-items:center;gap:12px;padding-top:6px;
@@ -296,17 +296,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
 
 <section class="caps">
 
-  <article class="cap" data-b="prescrição posologia calculada 403 medicamentos, 1.520 apresentações e 2.281 esquemas. dose, volume, gotas e vazão de infusão a partir do peso e da idade.">
+  <article class="cap" data-b="prescrição posologia calculada dose, volume e vazão pelo peso.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-prescricao/" target="_blank" rel="noopener" aria-label="Abrir Prescrição">
       <div class="cap-prev" style="--tinge:#121619">
         <img class="prev" src="previas/prescricao.jpg" alt="Prévia de Prescrição" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">01</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">POSOLOGIA CALCULADA</div>
+        <div class="cap-kicker">CAPÍTULO 01 <span>·</span> POSOLOGIA CALCULADA</div>
         <h2>PRESCRIÇÃO</h2>
-        <p>403 medicamentos, 1.520 apresentações e 2.281 esquemas. Dose, volume, gotas e vazão de infusão a partir do peso e da idade.</p>
-        <div class="cap-frase">— Onde a dose deixa de ser estimativa.</div>
+        <p class="cap-sub">Dose, volume e vazão pelo peso.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -314,17 +313,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="catálogo anvisa registro e monografia 555 fármacos com monografia, 1.611 posologias por indicação e 10.000 esquemas. conversões, emergência e proveniência.">
+  <article class="cap" data-b="catálogo anvisa registro e monografia bula, indicação e esquema por fármaco.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-catalogo-farmacologico-anvisa/" target="_blank" rel="noopener" aria-label="Abrir Catálogo ANVISA">
       <div class="cap-prev" style="--tinge:#909397">
         <img class="prev" src="previas/catalogo-farmacologico-anvisa.jpg" alt="Prévia de Catálogo ANVISA" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">02</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">REGISTRO E MONOGRAFIA</div>
+        <div class="cap-kicker">CAPÍTULO 02 <span>·</span> REGISTRO E MONOGRAFIA</div>
         <h2>CATÁLOGO ANVISA</h2>
-        <p>555 fármacos com monografia, 1.611 posologias por indicação e 10.000 esquemas. Conversões, emergência e proveniência.</p>
-        <div class="cap-frase">— Tudo o que a bula diz, num lugar só.</div>
+        <p class="cap-sub">Bula, indicação e esquema por fármaco.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -332,17 +330,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="catálogo posológico índice de consulta catálogo posológico com atualizações diárias e busca pelo nome do fármaco.">
+  <article class="cap" data-b="catálogo posológico índice de consulta busca posológica por nome.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-catalogo-pediatrico/" target="_blank" rel="noopener" aria-label="Abrir Catálogo Posológico">
       <div class="cap-prev" style="--tinge:#141318">
         <img class="prev" src="previas/catalogo-pediatrico.jpg" alt="Prévia de Catálogo Posológico" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">03</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">ÍNDICE DE CONSULTA</div>
+        <div class="cap-kicker">CAPÍTULO 03 <span>·</span> ÍNDICE DE CONSULTA</div>
         <h2>CATÁLOGO POSOLÓGICO</h2>
-        <p>Catálogo posológico com atualizações diárias e busca pelo nome do fármaco.</p>
-        <div class="cap-frase">— Consultar rápido, sem procurar.</div>
+        <p class="cap-sub">Busca posológica por nome.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -350,17 +347,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="pps v2.0 protocolos numerados script mestre ampliado e terapêutica completa, com protocolos clínicos numerados.">
+  <article class="cap" data-b="pps v2.0 protocolos numerados conduta clínica em ordem.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-prescricao-pediatrica-segura/" target="_blank" rel="noopener" aria-label="Abrir PPS v2.0">
       <div class="cap-prev" style="--tinge:#262e2d">
         <img class="prev" src="previas/prescricao-pediatrica-segura.jpg" alt="Prévia de PPS v2.0" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">04</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">PROTOCOLOS NUMERADOS</div>
+        <div class="cap-kicker">CAPÍTULO 04 <span>·</span> PROTOCOLOS NUMERADOS</div>
         <h2>PPS V2.0</h2>
-        <p>Script mestre ampliado e terapêutica completa, com protocolos clínicos numerados.</p>
-        <div class="cap-frase">— O protocolo inteiro, na ordem certa.</div>
+        <p class="cap-sub">Conduta clínica em ordem.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -368,17 +364,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="receitapediago acervo versionado revisão clínica e contratos versionados do acervo receita ped.">
+  <article class="cap" data-b="receitapediago acervo versionado cada versão, rastreável.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-receitapediago/" target="_blank" rel="noopener" aria-label="Abrir ReceitaPediago">
       <div class="cap-prev" style="--tinge:#303234">
         <img class="prev" src="previas/receitapediago.jpg" alt="Prévia de ReceitaPediago" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">05</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">ACERVO VERSIONADO</div>
+        <div class="cap-kicker">CAPÍTULO 05 <span>·</span> ACERVO VERSIONADO</div>
         <h2>RECEITAPEDIAGO</h2>
-        <p>Revisão clínica e contratos versionados do acervo Receita PED.</p>
-        <div class="cap-frase">— Cada versão, rastreável.</div>
+        <p class="cap-sub">Cada versão, rastreável.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -386,17 +381,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="infusão bic bomba de infusão drogas vasoativas e sedativos em infusão contínua, com regras de diluição por kg.">
+  <article class="cap" data-b="infusão bic bomba de infusão da ampola à vazão em ml/h.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-infusao-bic/" target="_blank" rel="noopener" aria-label="Abrir Infusão BIC">
       <div class="cap-prev" style="--tinge:#1a1b1d">
         <img class="prev" src="previas/infusao-bic.jpg" alt="Prévia de Infusão BIC" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">06</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">BOMBA DE INFUSÃO</div>
+        <div class="cap-kicker">CAPÍTULO 06 <span>·</span> BOMBA DE INFUSÃO</div>
         <h2>INFUSÃO BIC</h2>
-        <p>Drogas vasoativas e sedativos em infusão contínua, com regras de diluição por kg.</p>
-        <div class="cap-frase">— Da ampola à vazão, em mL/h.</div>
+        <p class="cap-sub">Da ampola à vazão em mL/h.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -404,17 +398,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="diagnósticos conduta por diagnóstico 385 diagnósticos com orientação clínica, riscos, evolução esperada e opções terapêuticas por indicação.">
+  <article class="cap" data-b="diagnósticos conduta por diagnóstico o que fazer, temer e esperar.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-dx-pediatricos-392/" target="_blank" rel="noopener" aria-label="Abrir Diagnósticos">
       <div class="cap-prev" style="--tinge:#1b2221">
         <img class="prev" src="previas/dx-pediatricos-392.jpg" alt="Prévia de Diagnósticos" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">07</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CONDUTA POR DIAGNÓSTICO</div>
+        <div class="cap-kicker">CAPÍTULO 07 <span>·</span> CONDUTA POR DIAGNÓSTICO</div>
         <h2>DIAGNÓSTICOS</h2>
-        <p>385 diagnósticos com orientação clínica, riscos, evolução esperada e opções terapêuticas por indicação.</p>
-        <div class="cap-frase">— O que fazer, o que temer, o que esperar.</div>
+        <p class="cap-sub">O que fazer, temer e esperar.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -422,17 +415,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="catálogo de diagnósticos índice nominal 315 do catálogo central somados a 1.500 nominais — 1.815 registros consultáveis.">
+  <article class="cap" data-b="catálogo de diagnósticos índice nominal 1.815 diagnósticos por nome.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-catalogo-diagnosticos/" target="_blank" rel="noopener" aria-label="Abrir Catálogo de Diagnósticos">
       <div class="cap-prev" style="--tinge:#121119">
         <img class="prev" src="previas/catalogo-diagnosticos.jpg" alt="Prévia de Catálogo de Diagnósticos" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">08</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">ÍNDICE NOMINAL</div>
+        <div class="cap-kicker">CAPÍTULO 08 <span>·</span> ÍNDICE NOMINAL</div>
         <h2>CATÁLOGO DE DIAGNÓSTICOS</h2>
-        <p>315 do catálogo central somados a 1.500 nominais — 1.815 registros consultáveis.</p>
-        <div class="cap-frase">— O acervo completo, por nome.</div>
+        <p class="cap-sub">1.815 diagnósticos por nome.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -440,17 +432,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="anamnese roteiro de consulta anamnese e exame físico guiados por sistemas e por abcde.">
+  <article class="cap" data-b="anamnese roteiro de consulta anamnese e exame por sistemas.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-anamnese-pediatrica/" target="_blank" rel="noopener" aria-label="Abrir Anamnese">
       <div class="cap-prev" style="--tinge:#1d1e23">
         <img class="prev" src="previas/anamnese-pediatrica.jpg" alt="Prévia de Anamnese" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">09</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">ROTEIRO DE CONSULTA</div>
+        <div class="cap-kicker">CAPÍTULO 09 <span>·</span> ROTEIRO DE CONSULTA</div>
         <h2>ANAMNESE</h2>
-        <p>Anamnese e exame físico guiados por sistemas e por ABCDE.</p>
-        <div class="cap-frase">— Nada fica de fora da história.</div>
+        <p class="cap-sub">Anamnese e exame por sistemas.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -458,17 +449,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="emergências sala vermelha condutas de urgência e emergência pediátrica organizadas por cenário clínico.">
+  <article class="cap" data-b="emergências sala vermelha urgência por cenário clínico.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-emergencias-terapeutica/" target="_blank" rel="noopener" aria-label="Abrir Emergências">
       <div class="cap-prev" style="--tinge:#1c1817">
         <img class="prev" src="previas/emergencias-terapeutica.jpg" alt="Prévia de Emergências" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">10</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">SALA VERMELHA</div>
+        <div class="cap-kicker">CAPÍTULO 10 <span>·</span> SALA VERMELHA</div>
         <h2>EMERGÊNCIAS</h2>
-        <p>Condutas de urgência e emergência pediátrica organizadas por cenário clínico.</p>
-        <div class="cap-frase">— Quando cada segundo decide.</div>
+        <p class="cap-sub">Urgência por cenário clínico.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -476,17 +466,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="reidratação fluidoterapia manutenção holliday-segar, expansão volêmica e reposição de perdas.">
+  <article class="cap" data-b="reidratação fluidoterapia do plano a ao c, com número.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-reidratacao-pediatrica/" target="_blank" rel="noopener" aria-label="Abrir Reidratação">
       <div class="cap-prev" style="--tinge:#161e20">
         <img class="prev" src="previas/reidratacao-pediatrica.jpg" alt="Prévia de Reidratação" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">11</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">FLUIDOTERAPIA</div>
+        <div class="cap-kicker">CAPÍTULO 11 <span>·</span> FLUIDOTERAPIA</div>
         <h2>REIDRATAÇÃO</h2>
-        <p>Manutenção Holliday-Segar, expansão volêmica e reposição de perdas.</p>
-        <div class="cap-frase">— Do plano A ao C, com número na mão.</div>
+        <p class="cap-sub">Do plano A ao C, com número.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -494,17 +483,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="infoswb compêndio compêndio de referência com dados clínicos consolidados para consulta rápida.">
+  <article class="cap" data-b="infoswb compêndio a referência de bolso.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-infoswb/" target="_blank" rel="noopener" aria-label="Abrir infosWB">
       <div class="cap-prev" style="--tinge:#161b14">
         <img class="prev" src="previas/infoswb.jpg" alt="Prévia de infosWB" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">12</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">COMPÊNDIO</div>
+        <div class="cap-kicker">CAPÍTULO 12 <span>·</span> COMPÊNDIO</div>
         <h2>INFOSWB</h2>
-        <p>Compêndio de referência com dados clínicos consolidados para consulta rápida.</p>
-        <div class="cap-frase">— A referência de bolso.</div>
+        <p class="cap-sub">A referência de bolso.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -512,17 +500,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="orientações aos pais alta e retorno cuidados domiciliares, sinais de alarme e critérios de retorno para a família.">
+  <article class="cap" data-b="orientações aos pais alta e retorno a consulta continua em casa.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-orientacoes-aos-pais/" target="_blank" rel="noopener" aria-label="Abrir Orientações aos Pais">
       <div class="cap-prev" style="--tinge:#182132">
         <img class="prev" src="previas/orientacoes-aos-pais.jpg" alt="Prévia de Orientações aos Pais" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">13</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">ALTA E RETORNO</div>
+        <div class="cap-kicker">CAPÍTULO 13 <span>·</span> ALTA E RETORNO</div>
         <h2>ORIENTAÇÕES AOS PAIS</h2>
-        <p>Cuidados domiciliares, sinais de alarme e critérios de retorno para a família.</p>
-        <div class="cap-frase">— A consulta continua em casa.</div>
+        <p class="cap-sub">A consulta continua em casa.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
@@ -530,17 +517,16 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
       </div>
     </a>
   </article>
-  <article class="cap" data-b="portal do acervo biblioteca todos os endereços dos sitegpts, incluindo a receita ped v2.0.">
+  <article class="cap" data-b="portal do acervo biblioteca o mapa de todos os endereços.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-sitegpts-30/" target="_blank" rel="noopener" aria-label="Abrir Portal do Acervo">
       <div class="cap-prev" style="--tinge:#1a1e23">
         <img class="prev" src="previas/sitegpts-30.jpg" alt="Prévia de Portal do Acervo" loading="lazy" width="720" height="450">
         <span class="cap-num"><span class="n">14</span><span class="de">/14</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">BIBLIOTECA</div>
+        <div class="cap-kicker">CAPÍTULO 14 <span>·</span> BIBLIOTECA</div>
         <h2>PORTAL DO ACERVO</h2>
-        <p>Todos os endereços dos SiteGPTs, incluindo a Receita PED v2.0.</p>
-        <div class="cap-frase">— O mapa de tudo.</div>
+        <p class="cap-sub">O mapa de todos os endereços.</p>
       </div>
       <div class="cap-acao">
         <span class="abrir">ABRIR</span>
