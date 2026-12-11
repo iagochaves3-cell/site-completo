@@ -73,5 +73,15 @@
   "arquivo": "sitegpts-30.jpg",
   "cor": "#1a1e23",
   "bytes": 36787
+ },
+ "parada": {
+  "arquivo": "parada.jpg",
+  "cor": "#19191c",
+  "bytes": 40286
+ },
+ "soroterapia": {
+  "arquivo": "soroterapia.jpg",
+  "cor": "#12181f",
+  "bytes": 31800
  }
 }
