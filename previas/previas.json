@@ -108,5 +108,10 @@
   "arquivo": "neonatologia.jpg",
   "cor": "#afb8bf",
   "bytes": 41933
+ },
+ "busca": {
+  "arquivo": "busca.jpg",
+  "cor": "#0c0d10",
+  "bytes": 31167
  }
 }
