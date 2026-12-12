@@ -113,5 +113,30 @@
   "arquivo": "busca.jpg",
   "cor": "#0c0d10",
   "bytes": 31167
+ },
+ "pediatric-flow-cdss": {
+  "arquivo": "pediatric-flow-cdss.jpg",
+  "cor": "#1b2934",
+  "bytes": 53266
+ },
+ "medicacoes-pediatricas": {
+  "arquivo": "medicacoes-pediatricas.jpg",
+  "cor": "#04142a",
+  "bytes": 4243
+ },
+ "laboratorioeradiografia": {
+  "arquivo": "laboratorioeradiografia.jpg",
+  "cor": "#fbfbfb",
+  "bytes": 10234
+ },
+ "dermatologia": {
+  "arquivo": "dermatologia.jpg",
+  "cor": "#273434",
+  "bytes": 33289
+ },
+ "abordagem-clinica": {
+  "arquivo": "abordagem-clinica.jpg",
+  "cor": "#1b1713",
+  "bytes": 29921
  }
 }
