@@ -244,111 +244,12 @@ footer .dir{display:flex;align-items:flex-end;justify-content:flex-end;
 </style>
 </head>
 <body>
-<style id="pp-barra-voltar">
-#pp-barra{position:fixed;top:0;left:0;right:0;z-index:2147483000;height:60px;
-display:flex;align-items:center;gap:14px;padding:0 16px;
-background:#080808;border-bottom:1px solid #2a2a2a;
-font-family:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
--webkit-font-smoothing:antialiased;box-shadow:0 2px 18px rgba(0,0,0,.55)}
-#pp-barra .pp-logo{display:flex;align-items:center;gap:8px;color:#f4f4f2;text-decoration:none;
-font-size:13px;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
-#pp-barra .pp-logo i{width:20px;height:20px;border:1.5px solid #f4f4f2;border-radius:50%;
-display:grid;place-items:center;font-style:normal;font-size:8px;font-weight:700}
-#pp-barra .pp-nome{margin-left:auto;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:10px;
-letter-spacing:.18em;text-transform:uppercase;color:#8a8a86;white-space:nowrap;
-overflow:hidden;text-overflow:ellipsis;max-width:34vw}
-#pp-voltar{display:inline-flex;align-items:center;gap:9px;
-background:#f4f4f2;color:#080808;border:0;cursor:pointer;
-font-family:inherit;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
-padding:0 26px;height:42px;white-space:nowrap;
-transition:background .15s,color .15s,transform .12s}
-#pp-barra .pp-sep{width:1px;height:22px;background:#2f2f2f;flex:0 0 auto}
-#pp-voltar:hover{background:#080808;color:#f4f4f2;outline:1px solid #f4f4f2;
-outline-offset:-1px;transform:translateX(-2px)}
-#pp-voltar span{font-size:15px;line-height:1;letter-spacing:0}
-body{padding-top:60px!important}
-body>#pp-barra{padding-top:0!important}
-@media(max-width:600px){
- #pp-barra{height:54px;padding:0 10px;gap:10px}
- #pp-voltar{height:38px;padding:0 16px;font-size:11px}
- #pp-barra .pp-nome{max-width:26vw;font-size:9px}
- body{padding-top:54px!important}
-}
-@media print{#pp-barra{display:none!important}body{padding-top:0!important}}
-
-
-
-/* ===== pp-tema: camada visual do acervo pediatrico ===== */
-html{ -webkit-font-smoothing:antialiased }
-body{ text-rendering:optimizeLegibility }
-/* controles: so normaliza altura quando o site nao define um sistema proprio.
-   min-height e MINIMO: nunca reduz um controle ja desenhado maior. */
-/* controles: herdam a altura que o site desenhou.
-   So aplicamos um minimo de toque quando o campo nao tem altura propria. */
-button,input,select,textarea{
-  font-family:"Helvetica Neue",Helvetica,Arial,system-ui,-apple-system,sans-serif !important;
-}
-input:focus-visible,select:focus-visible,textarea:focus-visible,
-button:focus-visible,a:focus-visible{ outline:2px solid currentColor !important; outline-offset:2px !important }
-button:disabled{ opacity:.5 !important; cursor:not-allowed !important }
-h1{ letter-spacing:-.025em; line-height:1.12 }
-h2{ letter-spacing:-.018em; line-height:1.2 }
-th{ text-align:left; font-weight:700 }
-th,td{ padding:8px 10px; vertical-align:top }
-@media print{
-  #pp-barra,nav[role=tablist]{ display:none !important }
-  body{ margin-top:0 !important }
-}
-/* ===== fim pp-tema ===== */
-</style>
-<div id="pp-barra" role="navigation" aria-label="Voltar ao painel">
-  <button id="pp-voltar" type="button" title="Voltar ao Painel Pediátrico">
-    <span aria-hidden="true">←</span> Voltar
-  </button>
-  <span class="pp-sep" aria-hidden="true"></span>
-  <a class="pp-logo" href="https://iagochaves3-cell.github.io/site-painel-pediatrico/"><i>PP</i>acervo pediátrico</a>
-  <span class="pp-nome">Painel Pediátrico Completo</span>
-</div>
-<script>
-(function(){
-"use strict";
-var PAINEL="https://iagochaves3-cell.github.io/site-painel-pediatrico/";
-function volta(){
-  try{
-    if(window.parent&&window.parent!==window&&window.parent.PAINEL_VOLTAR){
-      window.parent.PAINEL_VOLTAR(); return;
-    }
-  }catch(e){}
-  if(document.referrer&&document.referrer.indexOf("site-painel-pediatrico")>=0){
-    history.back(); return;
-  }
-  window.location.href=PAINEL;
-}
-// garante que a barra não cubra o conteúdo (alguns motores ignoram padding no body)
-(function(){
-  var b=document.getElementById("pp-barra");
-  function ajusta(){
-    var h=b.offsetHeight||60;
-    document.body.style.setProperty("padding-top",h+"px","important");
-    document.body.style.setProperty("box-sizing","border-box","important");
-  }
-  ajusta();
-  window.addEventListener("resize",ajusta);
-  window.addEventListener("load",ajusta);
-})();
-document.getElementById("pp-voltar").addEventListener("click",volta);
-document.addEventListener("keydown",function(e){
-  if(e.key==="Escape"&&!e.defaultPrevented) volta();
-});
-})();
-</script>
-
 
 <section class="capa">
   <div class="topo">
     <a class="marca" href="https://iagochaves3-cell.github.io/site-painel-pediatrico/"><i>PP</i> acervo pediátrico</a>
     <div class="direita">
-      <span>22 PROJETOS</span>
+      <span>23 PROJETOS</span>
       <a href="https://iagochaves3-cell.github.io/site-painel-pediatrico/">PAINEL POR ABAS ↗</a>
     </div>
   </div>
@@ -374,7 +275,7 @@ document.addEventListener("keydown",function(e){
       <div class="campo">
         <label for="dx">Diagnóstico</label>
         <input id="dx" name="dx" type="text" list="diagnosticos" placeholder="digite para filtrar">
-        <datalist id="diagnosticos"><option value="Abscesso pulmonar"></option><option value="Abscesso subcutâneo"></option><option value="Abuso físico infantil"></option><option value="Abuso sexual infantil"></option><option value="Acidente ofídico botrópico"></option><option value="Acidente ofídico crotálico"></option><option value="Aderência balanoprepucial"></option><option value="Agamaglobulinemia ligada ao X"></option><option value="Alergia a frutos do mar"></option><option value="Alergia a medicamentos (Penicilina)"></option><option value="Alergia a veneno de himeópteros"></option><option value="Alergia ao amendoim"></option><option value="Alergia ao ovo de galinha"></option><option value="Alergia à proteína do leite de vaca"></option><option value="Alergia à proteína do leite de vaca IgE mediada"></option><option value="Alergia à proteína do leite de vaca não IgE mediada"></option><option value="Amebíase intestinal"></option><option value="Amigdalite estreptocócica"></option><option value="Anafilaxia alimentar"></option><option value="Anafilaxia por medicamentos"></option><option value="Ancilostomíase"></option><option value="Anemia aplásica adquirida"></option><option value="Anemia da prematuridade"></option><option value="Anemia de Fanconi"></option><option value="Anemia falciforme (SC)"></option><option value="Anemia falciforme (SS)"></option><option value="Anemia ferropriva"></option><option value="Angioedema hereditário"></option><option value="Anomalia anorretal tipo fístula perineal"></option><option value="Anomalia de Ebstein"></option><option value="Apneia da prematuridade"></option><option value="Artrite idiopática juvenil oligoarticular"></option><option value="Artrite idiopática juvenil poliarticular IgF negativo"></option><option value="Artrite idiopática juvenil sistêmica"></option><option value="Artrite séptica"></option><option value="Artrite séptica do joelho"></option><option value="Artrite séptica do quadril"></option><option value="Ascaridíase"></option><option value="Asfixia neonatal grave"></option><option value="Asfixia perinatal"></option><option value="Asma atópica"></option><option value="Asma não atópica"></option><option value="Aspiração de corpo estranho (amendoim)"></option><option value="Ataxia cerebelar aguda"></option><option value="Ataxia cerebelar aguda agudo"></option><option value="Atelectasia lobar"></option><option value="Atresia tricúspide"></option><option value="Bartonelose (Doença da arranhadura do gato)"></option><option value="Beta-talassemia maior"></option><option value="Beta-talassemia menor"></option><option value="Bossa serossanguinolenta"></option><option value="Bronquiolite obliterante"></option><option value="Bronquiolite viral aguda por Rinovírus"></option><option value="Bronquiolite viral aguda por VSR"></option><option value="Brucelose"></option><option value="Candidíase de fraldas"></option><option value="Candidíase oral (Sapo)"></option><option value="Cefaleia tensional"></option><option value="Cefalohematoma"></option><option value="Celulite orbitária"></option><option value="Celulite periorbitária"></option><option value="Cifose de Scheuermann"></option><option value="Cisticercose humana"></option><option value="Citomegalovirose adquirida"></option><option value="Citomegalovirose congênita"></option><option value="Coartação da aorta"></option><option value="Comunicação interatrial"></option><option value="Comunicação interventricular"></option><option value="Condiloma acuminado infantil"></option><option value="Conjuntivite neonatal por Chlamydia"></option><option value="Conjuntivite neonatal por Neisseria gonorrhoeae"></option><option value="Conjuntivite neonatal química"></option><option value="Constipação intestinal funcional"></option><option value="Constipação intestinal funcional (secundária)"></option><option value="Coqueluche"></option><option value="Coreia de Sydenham"></option><option value="Criptorquidia"></option><option value="Crise febril complexa"></option><option value="Crise febril simples"></option><option value="Crupe espasmódico"></option><option value="Deficiência de hormônio do crescimento (GH)"></option><option value="Deficiência de hormônio do crescimento (GH) (de origem especificada)"></option><option value="Deficiência de hormônio do crescimento (GH) (secundária)"></option><option value="Deficiência seletiva de IgA"></option><option value="Dengue clássica"></option><option value="Dengue com sinais de alarme"></option><option value="Dengue grave"></option><option value="Depressão infantil"></option><option value="Dermatite atópica"></option><option value="Dermatite de contato alérgica"></option><option value="Dermatite de fraldas"></option><option value="Dermatite seborreica do lactente"></option><option value="Dermatomiosite juvenil"></option><option value="Derrame pleural"></option><option value="Derrame pleural paraneumônico recorrente"></option><option value="Diabetes insípido central"></option><option value="Diabetes mellitus tipo 1"></option><option value="Diabetes mellitus tipo 2"></option><option value="Difteria"></option><option value="Displasia broncopulmonar"></option><option value="Displasia broncopulmonar clássica"></option><option value="Displasia broncopulmonar clássica (secundária)"></option><option value="Displasia fibrosa óssea"></option><option value="Doença celíaca"></option><option value="Doença de Chagas aguda"></option><option value="Doença de Chagas congênita"></option><option value="Doença de Crohn"></option><option value="Doença de Kawasaki clássica"></option><option value="Doença de Kawasaki incompleta"></option><option value="Doença de Legg-Calvé Perthes"></option><option value="Doença de Von Willebrand"></option><option value="Doença do refluxo gastroesofágico"></option><option value="Doença granulomatosa crônica"></option><option value="Drenagem anômala total das veias pulmonares"></option><option value="Drenagem anômala total das veias pulmonares (de origem especificada)"></option><option value="Drenagem anômala total das veias pulmonares (secundária)"></option><option value="Dupla via de saída do ventrículo direito"></option><option value="Dupla via de saída do ventrículo direito (secundária)"></option><option value="Empiema pleural"></option><option value="Encefalite herpética"></option><option value="Encefalopatia hipóxico isquêmica"></option><option value="Enterobíase (Oxiuríase)"></option><option value="Enterocolite necrotante"></option><option value="Enurese noturna monossintomática"></option><option value="Enxaqueca com aura"></option><option value="Enxaqueca sem aura"></option><option value="Epifisite da tuberosidade tibial (Osgood-Schlatter)"></option><option value="Epifisiólise proximal do fêmur"></option><option value="Epiglotite aguda"></option><option value="Epilepsia mioclônica juvenil"></option><option value="Epispádia"></option><option value="Erisipela"></option><option value="Eritema infeccioso (Parvovírus B19)"></option><option value="Eritema multiforme"></option><option value="Escabiose"></option><option value="Escarlatina"></option><option value="Esclerodermia localizada (Morfeia)"></option><option value="Esclerose tuberosa"></option><option value="Escoliose idiopática do adolescente"></option><option value="Esofagite eosinofílica"></option><option value="Estafilococcia cutânea"></option><option value="Estenose hipertrófica do piloro"></option><option value="Estenose valvar aórtica"></option><option value="Estenose valvar pulmonar"></option><option value="Estrongiloidíase"></option><option value="Exantema súbito (Roséola infantum)"></option><option value="Extrofia vesical"></option><option value="Fascite necrosante"></option><option value="Febre amarela"></option><option value="Febre de Chikungunya"></option><option value="Febre familiar do Mediterrâneo"></option><option value="Febre maculosa"></option><option value="Febre reumática aguda com artrite"></option><option value="Febre reumática aguda com cardite"></option><option value="Fenda palatina isolada"></option><option value="Fibrose cística"></option><option value="Fimose"></option><option value="Fimose fisiológica"></option><option value="Fitofotodermatite"></option><option value="Fobia social na infância"></option><option value="Fratura em galho verde do rádio"></option><option value="Fratura supracondiliana do úmero"></option><option value="Furunculose"></option><option value="Gastrite por H. pylori"></option><option value="Gastroenterite bacteriana por Campylobacter"></option><option value="Gastroenterite bacteriana por Salmonella"></option><option value="Gastroenterite bacteriana por Shigella"></option><option value="Gastroenterite por Adenovírus entérico"></option><option value="Gastroenterite por Escherichia coli enteropatogênica"></option><option value="Gastroenterite por Norovírus"></option><option value="Gastroenterite por Rotavírus"></option><option value="Gengivostomatite herpética aguda"></option><option value="Giardíase"></option><option value="Glomeruloesclerose focal e segmental"></option><option value="Glomeruloesclerose focal e segmental (secundária)"></option><option value="Glomerulonefrite difusa aguda pós-estreptocócica"></option><option value="Glomerulonefrite difusa aguda pós-estreptocócica (de origem especificada)"></option><option value="Glomerulonefrite difusa aguda pós-estreptocócica (secundária)"></option><option value="Granulomatose com poliangiite"></option><option value="Hemangioma da infância"></option><option value="Hemofilia A grave"></option><option value="Hemofilia B"></option><option value="Hemorragia peri intraventricular grau I"></option><option value="Hemorragia peri intraventricular grau II"></option><option value="Hemorragia peri intraventricular grau III"></option><option value="Hemorragia peri intraventricular grau IV"></option><option value="Herpes simples neonatal"></option><option value="Herpes zóster"></option><option value="Hidrocele"></option><option value="Hidrocele comunicante"></option><option value="Hidrocele não comunicante"></option><option value="Hiperplasia adrenal"></option><option value="Hiperplasia adrenal congênita forma perdedora de sal"></option><option value="Hiperplasia adrenal congênita forma perdedora de sal (de origem especificada)"></option><option value="Hiperplasia adrenal congênita forma perdedora de sal (secundária)"></option><option value="Hiperplasia adrenal congênita forma virilizante simples"></option><option value="Hipertireoidismo (Doença de Graves)"></option><option value="Hipertireoidismo (Doença de Graves) (secundária)"></option><option value="Hipocalcemia neonatal"></option><option value="Hipoglicemia neonatal"></option><option value="Hipospádia distal"></option><option value="Hipospádia proximal"></option><option value="Hipotireoidismo adquirido"></option><option value="Hipotireoidismo congênito"></option><option value="Histoplasmose pulmonar"></option><option value="Hérnia inguinal congênita"></option><option value="Hérnia umbilical"></option><option value="Icterícia neonatal fisiológica"></option><option value="Icterícia por incompatibilidade ABO"></option><option value="Icterícia por incompatibilidade Rh"></option><option value="Icterícia por leite materno"></option><option value="Impetigo"></option><option value="Impetigo bolhoso"></option><option value="Impetigo crostoso"></option><option value="Imunodeficiência combinada grave (SCID)"></option><option value="Imunodeficiência comum variável"></option><option value="Infecção do trato urinário alta (Pielonefrite)"></option><option value="Infecção do trato urinário alta (Pielonefrite) (secundária)"></option><option value="Infecção do trato urinário baixa (Cistite)"></option><option value="Infecção do trato urinário baixa (Cistite) (secundária)"></option><option value="Influenza A"></option><option value="Influenza B"></option><option value="Ingestão de bateria em botão"></option><option value="Ingestão de corpo estranho (moeda)"></option><option value="Intolerância à lactose primária"></option><option value="Intolerância à lactose primária (secundária)"></option><option value="Intolerância à lactose secundária"></option><option value="Intolerância à lactose secundária (secundária)"></option><option value="Intoxicação por ferro"></option><option value="Intoxicação por paracetamol"></option><option value="Intoxicação por saneantes domésticos"></option><option value="Intussuscepção intestinal"></option><option value="Laringotraqueobronquite aguda (Crupe viral)"></option><option value="Larva migrans cutânea"></option><option value="Larva migrans visceral"></option><option value="Leishmaniose tegumentar americana"></option><option value="Leishmaniose visceral (Calazar)"></option><option value="Leptospirose icterohemorrágica"></option><option value="Leucemia linfoide aguda (LLA)"></option><option value="Leucemia mieloide aguda (LMA)"></option><option value="Leucomalácia periventricular"></option><option value="Linfoma de Hodgkin"></option><option value="Linfoma não-Hodgkin Burkitt"></option><option value="Lábio leporino com fenda palatina"></option><option value="Lúpus eritematoso sistêmico juvenil"></option><option value="Malária por Plasmodium falciparum"></option><option value="Malária por Plasmodium vivax"></option><option value="Mancha mongólica"></option><option value="Meduloblastoma"></option><option value="Megacólon congênito (Doença de Hirschsprung)"></option><option value="Megacólon congênito (Doença de Hirschsprung) (de origem especificada)"></option><option value="Megacólon congênito (Doença de Hirschsprung) (secundária)"></option><option value="Meningite bacteriana"></option><option value="Meningite meningocócica sorogrupo B"></option><option value="Meningite meningocócica sorogrupo C"></option><option value="Meningite neonatal"></option><option value="Meningite pneumocócica"></option><option value="Meningite por Haemophilus influenzae b"></option><option value="Meningite tuberculosa"></option><option value="Meningite viral"></option><option value="Micoses superficiais (Tinea capitis)"></option><option value="Mielomeningocele"></option><option value="Miosite infecciosa"></option><option value="Molusco contagioso"></option><option value="Mononucleose infecciosa (EBV)"></option><option value="Neuroblastoma"></option><option value="Neurofibromatose tipo 1"></option><option value="Neutropenia congênita grave"></option><option value="Obesidade infantojuvenil"></option><option value="Onfalite"></option><option value="Osteogênese imperfeita tipo I"></option><option value="Osteomielite aguda do fêmur"></option><option value="Osteomielite crônica"></option><option value="Osteossarcoma"></option><option value="Otite média aguda"></option><option value="Pan-hipopituitarismo"></option><option value="Panarício herpético"></option><option value="Paracoccidioidomicose forma juvenil"></option><option value="Paralisia cerebral discinética"></option><option value="Paralisia cerebral espástica diplégica"></option><option value="Paralisia cerebral espástica diplégica (secundária)"></option><option value="Paralisia cerebral espástica quadriplégica"></option><option value="Paralisia cerebral espástica quadriplégica (secundária)"></option><option value="Paralisia do plexo braquial neonatal"></option><option value="Parotidite infecciosa (Caxumba)"></option><option value="Pediculose"></option><option value="Pediculose do couro cabeludo"></option><option value="Persistência do canal arterial"></option><option value="Picada de escorpião Tityus serrulatus"></option><option value="Pitiríase alba"></option><option value="Pitiríase rósea de Gilbert"></option><option value="Pitiríase versicolor"></option><option value="Pneumonia adquirida na comunidade por Streptococcus"></option><option value="Pneumonia estafilocócica"></option><option value="Pneumonia neonatal"></option><option value="Pneumonia pneumocócica"></option><option value="Pneumonia por Chlamydia"></option><option value="Pneumonia por Mycoplasma"></option><option value="Pneumonia por Mycoplasma pneumoniae"></option><option value="Pneumonia por Streptococcus pneumoniae"></option><option value="Pneumonia por aspiração"></option><option value="Pneumonia viral por Adenovírus"></option><option value="Pneumonia viral por Adenovírus (secundária)"></option><option value="Pneumonia viral por Influenza"></option><option value="Pneumotórax espontâneo"></option><option value="Policitemia neonatal"></option><option value="Pseudotumor cerebral"></option><option value="Psoríase vulgar infantil"></option><option value="Puberdade precoce"></option><option value="Puberdade precoce central"></option><option value="Puberdade precoce periférica (secundária)"></option><option value="Puberdade precoce periférica de origem infecciosa"></option><option value="Pé cavo"></option><option value="Pé plano fisiológico"></option><option value="Pé torto congênito"></option><option value="Púrpura de Henoch Schönlein"></option><option value="Púrpura trombocitopênica imune aguda"></option><option value="Queimadura de 1º grau por insolação"></option><option value="Queimadura de 2º grau por escaldadura"></option><option value="Queimadura de 3º grau por chama"></option><option value="Raquitismo carencial"></option><option value="Refluxo vesicoureteral grau I"></option><option value="Refluxo vesicoureteral grau II"></option><option value="Refluxo vesicoureteral grau III"></option><option value="Refluxo vesicoureteral grau IV"></option><option value="Refluxo vesicoureteral grau V"></option><option value="Resfriado comum"></option><option value="Retinopatia da prematuridade"></option><option value="Retocolite ulcerativa"></option><option value="Rinite alérgica intermitente leve"></option><option value="Rinite alérgica persistente moderada-grave"></option><option value="Rubéola congênita"></option><option value="Sarampo"></option><option value="Schistossomose mansoni"></option><option value="Sepse neonatal precoce"></option><option value="Sepse neonatal tardia"></option><option value="Sinovite transitória do quadril"></option><option value="Sinusite bacteriana aguda"></option><option value="Subluxação da cabeça do rádio (Pronação dolorosa)"></option><option value="Sífilis congênita precoce"></option><option value="Sífilis congênita tardia"></option><option value="Síndrome congênita pelo Zika vírus"></option><option value="Síndrome da angústia respiratória do recém-nascido"></option><option value="Síndrome da hipoplasia do coração esquerdo"></option><option value="Síndrome da hipoplasia do coração esquerdo (de origem especificada)"></option><option value="Síndrome da hipoplasia do coração esquerdo (secundária)"></option><option value="Síndrome da pele escaldada estafilocócica"></option><option value="Síndrome de Angelman"></option><option value="Síndrome de DiGeorge"></option><option value="Síndrome de Down (Trissomia do 21)"></option><option value="Síndrome de Edwards (Trissomia do 18)"></option><option value="Síndrome de Hyper-IgE"></option><option value="Síndrome de Klinefelter (47,XXY)"></option><option value="Síndrome de Lennox Gastaut (secundária)"></option><option value="Síndrome de Lennox Gastaut crônico"></option><option value="Síndrome de Lennox-Gastaut"></option><option value="Síndrome de Noonan"></option><option value="Síndrome de PFAPA"></option><option value="Síndrome de Patau (Trissomia do 13)"></option><option value="Síndrome de Prader-Willi"></option><option value="Síndrome de Tourette"></option><option value="Síndrome de Turner (45,X)"></option><option value="Síndrome de West"></option><option value="Síndrome de Williams"></option><option value="Síndrome de Wiskott-Aldrich"></option><option value="Síndrome de abstinência neonatal"></option><option value="Síndrome de aspiração de mecônio"></option><option value="Síndrome do X Frágil"></option><option value="Síndrome do bebê sacudido"></option><option value="Síndrome do intestino irritável"></option><option value="Síndrome do intestino irritável (secundária)"></option><option value="Síndrome metabólica infantil"></option><option value="Síndrome nefrótica por lesão mínima"></option><option value="Síndrome nefrótica por lesão mínima (secundária)"></option><option value="TDAH tipo desatento"></option><option value="TDAH tipo hiperativo impulsivo"></option><option value="TDAH tipo misto"></option><option value="Taquipneia transitória do recém-nascido"></option><option value="Teníase por Taenia saginata"></option><option value="Teníase por Taenia solium"></option><option value="Testículo ectópico"></option><option value="Tetralogia de Fallot"></option><option value="Tinea corporis"></option><option value="Tinea cruris"></option><option value="Tinea pedis"></option></datalist>
+        <datalist id="diagnosticos"><option value="Abscesso pulmonar"></option><option value="Abscesso subcutâneo"></option><option value="Abuso físico infantil"></option><option value="Abuso sexual infantil"></option><option value="Acidente ofídico botrópico"></option><option value="Acidente ofídico crotálico"></option><option value="Aderência balanoprepucial"></option><option value="Agamaglobulinemia ligada ao X"></option><option value="Alergia a frutos do mar"></option><option value="Alergia a medicamentos (Penicilina)"></option><option value="Alergia a veneno de himeópteros"></option><option value="Alergia ao amendoim"></option><option value="Alergia ao ovo de galinha"></option><option value="Alergia à proteína do leite de vaca"></option><option value="Alergia à proteína do leite de vaca IgE mediada"></option><option value="Alergia à proteína do leite de vaca não IgE mediada"></option><option value="Amebíase intestinal"></option><option value="Amigdalite estreptocócica"></option><option value="Anafilaxia alimentar"></option><option value="Anafilaxia por medicamentos"></option><option value="Ancilostomíase"></option><option value="Anemia aplásica adquirida"></option><option value="Anemia da prematuridade"></option><option value="Anemia de Fanconi"></option><option value="Anemia falciforme (SC)"></option><option value="Anemia falciforme (SS)"></option><option value="Anemia ferropriva"></option><option value="Angioedema hereditário"></option><option value="Anomalia anorretal tipo fístula perineal"></option><option value="Anomalia de Ebstein"></option><option value="Apneia da prematuridade"></option><option value="Artrite idiopática juvenil oligoarticular"></option><option value="Artrite idiopática juvenil poliarticular IgF negativo"></option><option value="Artrite idiopática juvenil sistêmica"></option><option value="Artrite séptica"></option><option value="Artrite séptica do joelho"></option><option value="Artrite séptica do quadril"></option><option value="Ascaridíase"></option><option value="Asfixia neonatal grave"></option><option value="Asfixia perinatal"></option><option value="Asma atópica"></option><option value="Asma não atópica"></option><option value="Aspiração de corpo estranho (amendoim)"></option><option value="Ataxia cerebelar aguda"></option><option value="Ataxia cerebelar aguda agudo"></option><option value="Atelectasia lobar"></option><option value="Atresia tricúspide"></option><option value="Bartonelose (Doença da arranhadura do gato)"></option><option value="Beta-talassemia maior"></option><option value="Beta-talassemia menor"></option><option value="Bossa serossanguinolenta"></option><option value="Bronquiolite obliterante"></option><option value="Bronquiolite viral aguda por Rinovírus"></option><option value="Bronquiolite viral aguda por VSR"></option><option value="Brucelose"></option><option value="Candidíase de fraldas"></option><option value="Candidíase oral (Sapo)"></option><option value="Cefaleia tensional"></option><option value="Cefalohematoma"></option><option value="Celulite orbitária"></option><option value="Celulite periorbitária"></option><option value="Cifose de Scheuermann"></option><option value="Cisticercose humana"></option><option value="Citomegalovirose adquirida"></option><option value="Citomegalovirose congênita"></option><option value="Coartação da aorta"></option><option value="Comunicação interatrial"></option><option value="Comunicação interventricular"></option><option value="Condiloma acuminado infantil"></option><option value="Conjuntivite neonatal por Chlamydia"></option><option value="Conjuntivite neonatal por Neisseria gonorrhoeae"></option><option value="Conjuntivite neonatal química"></option><option value="Constipação intestinal funcional"></option><option value="Constipação intestinal funcional (secundária)"></option><option value="Coqueluche"></option><option value="Coreia de Sydenham"></option><option value="Criptorquidia"></option><option value="Crise febril complexa"></option><option value="Crise febril simples"></option><option value="Crupe espasmódico"></option><option value="Deficiência de hormônio do crescimento (GH)"></option><option value="Deficiência de hormônio do crescimento (GH) (de origem especificada)"></option><option value="Deficiência de hormônio do crescimento (GH) (secundária)"></option><option value="Deficiência seletiva de IgA"></option><option value="Dengue clássica"></option><option value="Dengue com sinais de alarme"></option><option value="Dengue grave"></option><option value="Depressão infantil"></option><option value="Dermatite atópica"></option><option value="Dermatite de contato alérgica"></option><option value="Dermatite de fraldas"></option><option value="Dermatite seborreica do lactente"></option><option value="Dermatomiosite juvenil"></option><option value="Derrame pleural"></option><option value="Derrame pleural paraneumônico recorrente"></option><option value="Diabetes insípido central"></option><option value="Diabetes mellitus tipo 1"></option><option value="Diabetes mellitus tipo 2"></option><option value="Difteria"></option><option value="Displasia broncopulmonar"></option><option value="Displasia broncopulmonar clássica"></option><option value="Displasia broncopulmonar clássica (secundária)"></option><option value="Displasia fibrosa óssea"></option><option value="Doença celíaca"></option><option value="Doença de Chagas aguda"></option><option value="Doença de Chagas congênita"></option><option value="Doença de Crohn"></option><option value="Doença de Kawasaki clássica"></option><option value="Doença de Kawasaki incompleta"></option><option value="Doença de Legg-Calvé Perthes"></option><option value="Doença de Von Willebrand"></option><option value="Doença do refluxo gastroesofágico"></option><option value="Doença granulomatosa crônica"></option><option value="Drenagem anômala total das veias pulmonares"></option><option value="Drenagem anômala total das veias pulmonares (de origem especificada)"></option><option value="Drenagem anômala total das veias pulmonares (secundária)"></option><option value="Dupla via de saída do ventrículo direito"></option><option value="Dupla via de saída do ventrículo direito (secundária)"></option><option value="Empiema pleural"></option><option value="Encefalite herpética"></option><option value="Encefalopatia hipóxico isquêmica"></option><option value="Enterobíase (Oxiuríase)"></option><option value="Enterocolite necrotante"></option><option value="Enurese noturna monossintomática"></option><option value="Enxaqueca com aura"></option><option value="Enxaqueca sem aura"></option><option value="Epifisite da tuberosidade tibial (Osgood-Schlatter)"></option><option value="Epifisiólise proximal do fêmur"></option><option value="Epiglotite aguda"></option><option value="Epilepsia mioclônica juvenil"></option><option value="Epispádia"></option><option value="Erisipela"></option><option value="Eritema infeccioso (Parvovírus B19)"></option><option value="Eritema multiforme"></option><option value="Escabiose"></option><option value="Escarlatina"></option><option value="Esclerodermia localizada (Morfeia)"></option><option value="Esclerose tuberosa"></option><option value="Escoliose idiopática do adolescente"></option><option value="Esofagite eosinofílica"></option><option value="Estafilococcia cutânea"></option><option value="Estenose hipertrófica do piloro"></option><option value="Estenose valvar aórtica"></option><option value="Estenose valvar pulmonar"></option><option value="Estrongiloidíase"></option><option value="Exantema súbito (Roséola infantum)"></option><option value="Extrofia vesical"></option><option value="Fascite necrosante"></option><option value="Febre amarela"></option><option value="Febre de Chikungunya"></option><option value="Febre familiar do Mediterrâneo"></option><option value="Febre maculosa"></option><option value="Febre reumática aguda com artrite"></option><option value="Febre reumática aguda com cardite"></option><option value="Fenda palatina isolada"></option><option value="Fibrose cística"></option><option value="Fimose"></option><option value="Fimose fisiológica"></option><option value="Fitofotodermatite"></option><option value="Fobia social na infância"></option><option value="Fratura em galho verde do rádio"></option><option value="Fratura supracondiliana do úmero"></option><option value="Furunculose"></option><option value="Gastrite por H. pylori"></option><option value="Gastroenterite bacteriana por Campylobacter"></option><option value="Gastroenterite bacteriana por Salmonella"></option><option value="Gastroenterite bacteriana por Shigella"></option><option value="Gastroenterite por Adenovírus entérico"></option><option value="Gastroenterite por Escherichia coli enteropatogênica"></option><option value="Gastroenterite por Norovírus"></option><option value="Gastroenterite por Rotavírus"></option><option value="Gengivostomatite herpética aguda"></option><option value="Giardíase"></option><option value="Glomeruloesclerose focal e segmental"></option><option value="Glomeruloesclerose focal e segmental (secundária)"></option><option value="Glomerulonefrite difusa aguda pós-estreptocócica"></option><option value="Glomerulonefrite difusa aguda pós-estreptocócica (de origem especificada)"></option><option value="Glomerulonefrite difusa aguda pós-estreptocócica (secundária)"></option><option value="Granulomatose com poliangiite"></option><option value="Hemangioma da infância"></option><option value="Hemofilia A grave"></option><option value="Hemofilia B"></option><option value="Hemorragia peri intraventricular grau I"></option><option value="Hemorragia peri intraventricular grau II"></option><option value="Hemorragia peri intraventricular grau III"></option><option value="Hemorragia peri intraventricular grau IV"></option><option value="Herpes simples neonatal"></option><option value="Herpes zóster"></option><option value="Hidrocele"></option><option value="Hidrocele comunicante"></option><option value="Hidrocele não comunicante"></option><option value="Hiperplasia adrenal"></option><option value="Hiperplasia adrenal congênita forma perdedora de sal"></option><option value="Hiperplasia adrenal congênita forma perdedora de sal (de origem especificada)"></option><option value="Hiperplasia adrenal congênita forma perdedora de sal (secundária)"></option><option value="Hiperplasia adrenal congênita forma virilizante simples"></option><option value="Hipertireoidismo (Doença de Graves)"></option><option value="Hipertireoidismo (Doença de Graves) (secundária)"></option><option value="Hipocalcemia neonatal"></option><option value="Hipoglicemia neonatal"></option><option value="Hipospádia distal"></option><option value="Hipospádia proximal"></option><option value="Hipotireoidismo adquirido"></option><option value="Hipotireoidismo congênito"></option><option value="Histoplasmose pulmonar"></option><option value="Hérnia inguinal congênita"></option><option value="Hérnia umbilical"></option><option value="Icterícia neonatal fisiológica"></option><option value="Icterícia por incompatibilidade ABO"></option><option value="Icterícia por incompatibilidade Rh"></option><option value="Icterícia por leite materno"></option><option value="Impetigo"></option><option value="Impetigo bolhoso"></option><option value="Impetigo crostoso"></option><option value="Imunodeficiência combinada grave (SCID)"></option><option value="Imunodeficiência comum variável"></option><option value="Infecção do trato urinário alta (Pielonefrite)"></option><option value="Infecção do trato urinário alta (Pielonefrite) (secundária)"></option><option value="Infecção do trato urinário baixa (Cistite)"></option><option value="Infecção do trato urinário baixa (Cistite) (secundária)"></option><option value="Influenza A"></option><option value="Influenza B"></option><option value="Ingestão de bateria em botão"></option><option value="Ingestão de corpo estranho (moeda)"></option><option value="Intolerância à lactose primária"></option><option value="Intolerância à lactose primária (secundária)"></option><option value="Intolerância à lactose secundária"></option><option value="Intolerância à lactose secundária (secundária)"></option><option value="Intoxicação por ferro"></option><option value="Intoxicação por paracetamol"></option><option value="Intoxicação por saneantes domésticos"></option><option value="Intussuscepção intestinal"></option><option value="Laringotraqueobronquite aguda (Crupe viral)"></option><option value="Larva migrans cutânea"></option><option value="Larva migrans visceral"></option><option value="Leishmaniose tegumentar americana"></option><option value="Leishmaniose visceral (Calazar)"></option><option value="Leptospirose icterohemorrágica"></option><option value="Leucemia linfoide aguda (LLA)"></option><option value="Leucemia mieloide aguda (LMA)"></option><option value="Leucomalácia periventricular"></option><option value="Linfoma de Hodgkin"></option><option value="Linfoma não-Hodgkin Burkitt"></option><option value="Lábio leporino com fenda palatina"></option><option value="Lúpus eritematoso sistêmico juvenil"></option><option value="Malária por Plasmodium falciparum"></option><option value="Malária por Plasmodium vivax"></option><option value="Mancha mongólica"></option><option value="Meduloblastoma"></option><option value="Megacólon congênito (Doença de Hirschsprung)"></option><option value="Megacólon congênito (Doença de Hirschsprung) (de origem especificada)"></option><option value="Megacólon congênito (Doença de Hirschsprung) (secundária)"></option><option value="Meningite bacteriana"></option><option value="Meningite meningocócica sorogrupo B"></option><option value="Meningite meningocócica sorogrupo C"></option><option value="Meningite neonatal"></option><option value="Meningite pneumocócica"></option><option value="Meningite por Haemophilus influenzae b"></option><option value="Meningite tuberculosa"></option><option value="Meningite viral"></option><option value="Micoses superficiais (Tinea capitis)"></option><option value="Mielomeningocele"></option><option value="Miosite infecciosa"></option><option value="Molusco contagioso"></option><option value="Mononucleose infecciosa (EBV)"></option><option value="Neuroblastoma"></option><option value="Neurofibromatose tipo 1"></option><option value="Neutropenia congênita grave"></option><option value="Obesidade infantojuvenil"></option><option value="Onfalite"></option><option value="Osteogênese imperfeita tipo I"></option><option value="Osteomielite aguda do fêmur"></option><option value="Osteomielite crônica"></option><option value="Osteossarcoma"></option><option value="Otite média aguda"></option><option value="Pan-hipopituitarismo"></option><option value="Panarício herpético"></option><option value="Paracoccidioidomicose forma juvenil"></option><option value="Paralisia cerebral discinética"></option><option value="Paralisia cerebral espástica diplégica"></option><option value="Paralisia cerebral espástica diplégica (secundária)"></option><option value="Paralisia cerebral espástica quadriplégica"></option><option value="Paralisia cerebral espástica quadriplégica (secundária)"></option><option value="Paralisia do plexo braquial neonatal"></option><option value="Parotidite infecciosa (Caxumba)"></option><option value="Pediculose"></option><option value="Pediculose do couro cabeludo"></option><option value="Persistência do canal arterial"></option><option value="Picada de escorpião Tityus serrulatus"></option><option value="Pitiríase alba"></option><option value="Pitiríase rósea de Gilbert"></option><option value="Pitiríase versicolor"></option><option value="Pneumonia adquirida na comunidade por Streptococcus"></option><option value="Pneumonia estafilocócica"></option><option value="Pneumonia neonatal"></option><option value="Pneumonia pneumocócica"></option><option value="Pneumonia por aspiração"></option><option value="Pneumonia por Chlamydia"></option><option value="Pneumonia por Mycoplasma"></option><option value="Pneumonia por Mycoplasma pneumoniae"></option><option value="Pneumonia por Streptococcus pneumoniae"></option><option value="Pneumonia viral por Adenovírus"></option><option value="Pneumonia viral por Adenovírus (secundária)"></option><option value="Pneumonia viral por Influenza"></option><option value="Pneumotórax espontâneo"></option><option value="Policitemia neonatal"></option><option value="Pseudotumor cerebral"></option><option value="Psoríase vulgar infantil"></option><option value="Puberdade precoce"></option><option value="Puberdade precoce central"></option><option value="Puberdade precoce periférica (secundária)"></option><option value="Puberdade precoce periférica de origem infecciosa"></option><option value="Pé cavo"></option><option value="Pé plano fisiológico"></option><option value="Pé torto congênito"></option><option value="Púrpura de Henoch Schönlein"></option><option value="Púrpura trombocitopênica imune aguda"></option><option value="Queimadura de 1º grau por insolação"></option><option value="Queimadura de 2º grau por escaldadura"></option><option value="Queimadura de 3º grau por chama"></option><option value="Raquitismo carencial"></option><option value="Refluxo vesicoureteral grau I"></option><option value="Refluxo vesicoureteral grau II"></option><option value="Refluxo vesicoureteral grau III"></option><option value="Refluxo vesicoureteral grau IV"></option><option value="Refluxo vesicoureteral grau V"></option><option value="Resfriado comum"></option><option value="Retinopatia da prematuridade"></option><option value="Retocolite ulcerativa"></option><option value="Rinite alérgica intermitente leve"></option><option value="Rinite alérgica persistente moderada-grave"></option><option value="Rubéola congênita"></option><option value="Sarampo"></option><option value="Schistossomose mansoni"></option><option value="Sepse neonatal precoce"></option><option value="Sepse neonatal tardia"></option><option value="Sinovite transitória do quadril"></option><option value="Sinusite bacteriana aguda"></option><option value="Subluxação da cabeça do rádio (Pronação dolorosa)"></option><option value="Sífilis congênita precoce"></option><option value="Sífilis congênita tardia"></option><option value="Síndrome congênita pelo Zika vírus"></option><option value="Síndrome da angústia respiratória do recém-nascido"></option><option value="Síndrome da hipoplasia do coração esquerdo"></option><option value="Síndrome da hipoplasia do coração esquerdo (de origem especificada)"></option><option value="Síndrome da hipoplasia do coração esquerdo (secundária)"></option><option value="Síndrome da pele escaldada estafilocócica"></option><option value="Síndrome de abstinência neonatal"></option><option value="Síndrome de Angelman"></option><option value="Síndrome de aspiração de mecônio"></option><option value="Síndrome de DiGeorge"></option><option value="Síndrome de Down (Trissomia do 21)"></option><option value="Síndrome de Edwards (Trissomia do 18)"></option><option value="Síndrome de Hyper-IgE"></option><option value="Síndrome de Klinefelter (47,XXY)"></option><option value="Síndrome de Lennox Gastaut (secundária)"></option><option value="Síndrome de Lennox Gastaut crônico"></option><option value="Síndrome de Lennox-Gastaut"></option><option value="Síndrome de Noonan"></option><option value="Síndrome de Patau (Trissomia do 13)"></option><option value="Síndrome de PFAPA"></option><option value="Síndrome de Prader-Willi"></option><option value="Síndrome de Tourette"></option><option value="Síndrome de Turner (45,X)"></option><option value="Síndrome de West"></option><option value="Síndrome de Williams"></option><option value="Síndrome de Wiskott-Aldrich"></option><option value="Síndrome do bebê sacudido"></option><option value="Síndrome do intestino irritável"></option><option value="Síndrome do intestino irritável (secundária)"></option><option value="Síndrome do X Frágil"></option><option value="Síndrome metabólica infantil"></option><option value="Síndrome nefrótica por lesão mínima"></option><option value="Síndrome nefrótica por lesão mínima (secundária)"></option><option value="Taquipneia transitória do recém-nascido"></option><option value="TDAH tipo desatento"></option><option value="TDAH tipo hiperativo impulsivo"></option><option value="TDAH tipo misto"></option><option value="Teníase por Taenia saginata"></option><option value="Teníase por Taenia solium"></option><option value="Testículo ectópico"></option><option value="Tetralogia de Fallot"></option><option value="Tinea corporis"></option><option value="Tinea cruris"></option><option value="Tinea pedis"></option></datalist>
         <span class="dica">385 diagnósticos</span>
       </div>
       <div class="acao">
@@ -387,7 +288,7 @@ document.addEventListener("keydown",function(e){
 
 <div class="secao-topo">
   <h2>Ferramentas do acervo</h2>
-  <span class="cont" id="cont">22 de 22 projetos</span>
+  <span class="cont" id="cont">23 de 23 projetos</span>
 </div>
 <div class="filtro-wrap">
   <input id="filtro" type="search" placeholder="Filtrar ferramentas por nome ou assunto…" autocomplete="off">
@@ -399,7 +300,7 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-busca/" target="_blank" rel="noopener" aria-label="Abrir Busca Única">
       <div class="cap-prev" style="--tinge:#0c0d10">
         <img class="prev" src="previas/busca.jpg" alt="Prévia de Busca Única" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">01</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">01</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
         <div class="cap-kicker">CAPÍTULO 01 <span>·</span> TODO O ACERVO EM UM CAMPO</div>
@@ -416,7 +317,7 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-prescricao/" target="_blank" rel="noopener" aria-label="Abrir Prescrição">
       <div class="cap-prev" style="--tinge:#121619">
         <img class="prev" src="previas/prescricao.jpg" alt="Prévia de Prescrição" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">02</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">02</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
         <div class="cap-kicker">CAPÍTULO 02 <span>·</span> POSOLOGIA CALCULADA</div>
@@ -433,7 +334,7 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-catalogo-farmacologico-anvisa/" target="_blank" rel="noopener" aria-label="Abrir Catálogo ANVISA">
       <div class="cap-prev" style="--tinge:#909397">
         <img class="prev" src="previas/catalogo-farmacologico-anvisa.jpg" alt="Prévia de Catálogo ANVISA" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">03</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">03</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
         <div class="cap-kicker">CAPÍTULO 03 <span>·</span> REGISTRO E MONOGRAFIA</div>
@@ -450,7 +351,7 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-catalogo-pediatrico/" target="_blank" rel="noopener" aria-label="Abrir Catálogo Posológico">
       <div class="cap-prev" style="--tinge:#141318">
         <img class="prev" src="previas/catalogo-pediatrico.jpg" alt="Prévia de Catálogo Posológico" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">04</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">04</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
         <div class="cap-kicker">CAPÍTULO 04 <span>·</span> ÍNDICE DE CONSULTA</div>
@@ -467,7 +368,7 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-prescricao-pediatrica-segura/" target="_blank" rel="noopener" aria-label="Abrir Receituário Domiciliar">
       <div class="cap-prev" style="--tinge:#272f2e">
         <img class="prev" src="previas/prescricao-pediatrica-segura.jpg" alt="Prévia de Receituário Domiciliar" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">05</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">05</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
         <div class="cap-kicker">CAPÍTULO 05 <span>·</span> PRESCRIÇÃO E PLANO DE CUIDADOS</div>
@@ -484,7 +385,7 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-receitapediago/" target="_blank" rel="noopener" aria-label="Abrir ReceitaPediago">
       <div class="cap-prev" style="--tinge:#303234">
         <img class="prev" src="previas/receitapediago.jpg" alt="Prévia de ReceitaPediago" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">06</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">06</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
         <div class="cap-kicker">CAPÍTULO 06 <span>·</span> ACERVO VERSIONADO</div>
@@ -501,7 +402,7 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-infusao-bic/" target="_blank" rel="noopener" aria-label="Abrir Infusão BIC">
       <div class="cap-prev" style="--tinge:#1a1b1d">
         <img class="prev" src="previas/infusao-bic.jpg" alt="Prévia de Infusão BIC" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">07</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">07</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
         <div class="cap-kicker">CAPÍTULO 07 <span>·</span> BOMBA DE INFUSÃO</div>
@@ -514,14 +415,31 @@ document.addEventListener("keydown",function(e){
       </div>
     </a>
   </article>
+  <article class="cap" data-b="bic completo todos os preparos 52 drogas e 183 preparos, por peso.">
+    <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-bic-completo/" target="_blank" rel="noopener" aria-label="Abrir BIC Completo">
+      <div class="cap-prev" style="--tinge:#111">
+        
+        <span class="cap-num"><span class="n">08</span><span class="de">/23</span></span>
+      </div>
+      <div class="cap-corpo">
+        <div class="cap-kicker">CAPÍTULO 08 <span>·</span> TODOS OS PREPAROS</div>
+        <h2>BIC COMPLETO</h2>
+        <p class="cap-sub">52 drogas e 183 preparos, por peso.</p>
+      </div>
+      <div class="cap-acao">
+        <span class="abrir">ABRIR</span>
+        <span class="seta" aria-hidden="true">↗</span>
+      </div>
+    </a>
+  </article>
   <article class="cap" data-b="folha de parada sala vermelha 55 itens com dose por peso.">
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-parada/" target="_blank" rel="noopener" aria-label="Abrir Folha de Parada">
       <div class="cap-prev" style="--tinge:#0b0d11">
         <img class="prev" src="previas/parada.jpg" alt="Prévia de Folha de Parada" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">08</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">09</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 08 <span>·</span> SALA VERMELHA</div>
+        <div class="cap-kicker">CAPÍTULO 09 <span>·</span> SALA VERMELHA</div>
         <h2>FOLHA DE PARADA</h2>
         <p class="cap-sub">55 itens com dose por peso.</p>
       </div>
@@ -535,10 +453,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-soroterapia/" target="_blank" rel="noopener" aria-label="Abrir Soroterapia">
       <div class="cap-prev" style="--tinge:#12181f">
         <img class="prev" src="previas/soroterapia.jpg" alt="Prévia de Soroterapia" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">09</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">10</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 09 <span>·</span> REIDRATAÇÃO E MANUTENÇÃO</div>
+        <div class="cap-kicker">CAPÍTULO 10 <span>·</span> REIDRATAÇÃO E MANUTENÇÃO</div>
         <h2>SOROTERAPIA</h2>
         <p class="cap-sub">Do plano A ao C, com número.</p>
       </div>
@@ -552,10 +470,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-soroterapia-completa/" target="_blank" rel="noopener" aria-label="Abrir Soroterapia Completa">
       <div class="cap-prev" style="--tinge:#131315">
         <img class="prev" src="previas/soroterapia-completa.jpg" alt="Prévia de Soroterapia Completa" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">10</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">11</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 10 <span>·</span> FLUIDOTERAPIA EM 10 MÓDULOS</div>
+        <div class="cap-kicker">CAPÍTULO 11 <span>·</span> FLUIDOTERAPIA EM 10 MÓDULOS</div>
         <h2>SOROTERAPIA COMPLETA</h2>
         <p class="cap-sub">Manutenção, composição, TIG, expansão.</p>
       </div>
@@ -569,10 +487,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-ventilacao/" target="_blank" rel="noopener" aria-label="Abrir Ventilação Mecânica">
       <div class="cap-prev" style="--tinge:#1a150e">
         <img class="prev" src="previas/ventilacao.jpg" alt="Prévia de Ventilação Mecânica" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">11</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">12</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 11 <span>·</span> SUPORTE VENTILATÓRIO</div>
+        <div class="cap-kicker">CAPÍTULO 12 <span>·</span> SUPORTE VENTILATÓRIO</div>
         <h2>VENTILAÇÃO MECÂNICA</h2>
         <p class="cap-sub">Cinco guias: parâmetros, sedação, curvas, desmame.</p>
       </div>
@@ -586,10 +504,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-neonatologia/" target="_blank" rel="noopener" aria-label="Abrir Neonatologia">
       <div class="cap-prev" style="--tinge:#afb8bf">
         <img class="prev" src="previas/neonatologia.jpg" alt="Prévia de Neonatologia" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">12</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">13</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 12 <span>·</span> DO NASCIMENTO AOS 28 DIAS</div>
+        <div class="cap-kicker">CAPÍTULO 13 <span>·</span> DO NASCIMENTO AOS 28 DIAS</div>
         <h2>NEONATOLOGIA</h2>
         <p class="cap-sub">46 capítulos e 646 temas do RN.</p>
       </div>
@@ -603,10 +521,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-escores/" target="_blank" rel="noopener" aria-label="Abrir Escores Clínicos">
       <div class="cap-prev" style="--tinge:#13251d">
         <img class="prev" src="previas/escores.jpg" alt="Prévia de Escores Clínicos" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">13</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">14</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 13 <span>·</span> DECISÃO COM CONTEXTO</div>
+        <div class="cap-kicker">CAPÍTULO 14 <span>·</span> DECISÃO COM CONTEXTO</div>
         <h2>ESCORES CLÍNICOS</h2>
         <p class="cap-sub">281 instrumentos em 37 especialidades.</p>
       </div>
@@ -620,10 +538,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-relatorios/" target="_blank" rel="noopener" aria-label="Abrir Relatórios Médicos">
       <div class="cap-prev" style="--tinge:#191919">
         <img class="prev" src="previas/relatorios.jpg" alt="Prévia de Relatórios Médicos" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">14</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">15</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 14 <span>·</span> DOCUMENTO CLÍNICO</div>
+        <div class="cap-kicker">CAPÍTULO 15 <span>·</span> DOCUMENTO CLÍNICO</div>
         <h2>RELATÓRIOS MÉDICOS</h2>
         <p class="cap-sub">Evolução, alta, transferência e perícia.</p>
       </div>
@@ -637,10 +555,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-dx-pediatricos-392/" target="_blank" rel="noopener" aria-label="Abrir Diagnósticos">
       <div class="cap-prev" style="--tinge:#1b2221">
         <img class="prev" src="previas/dx-pediatricos-392.jpg" alt="Prévia de Diagnósticos" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">15</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">16</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 15 <span>·</span> CONDUTA POR DIAGNÓSTICO</div>
+        <div class="cap-kicker">CAPÍTULO 16 <span>·</span> CONDUTA POR DIAGNÓSTICO</div>
         <h2>DIAGNÓSTICOS</h2>
         <p class="cap-sub">O que fazer, temer e esperar.</p>
       </div>
@@ -654,10 +572,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-catalogo-diagnosticos/" target="_blank" rel="noopener" aria-label="Abrir Catálogo de Diagnósticos">
       <div class="cap-prev" style="--tinge:#121119">
         <img class="prev" src="previas/catalogo-diagnosticos.jpg" alt="Prévia de Catálogo de Diagnósticos" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">16</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">17</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 16 <span>·</span> ÍNDICE NOMINAL</div>
+        <div class="cap-kicker">CAPÍTULO 17 <span>·</span> ÍNDICE NOMINAL</div>
         <h2>CATÁLOGO DE DIAGNÓSTICOS</h2>
         <p class="cap-sub">1.815 diagnósticos por nome.</p>
       </div>
@@ -671,10 +589,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-anamnese-pediatrica/" target="_blank" rel="noopener" aria-label="Abrir Anamnese">
       <div class="cap-prev" style="--tinge:#1d1e23">
         <img class="prev" src="previas/anamnese-pediatrica.jpg" alt="Prévia de Anamnese" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">17</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">18</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 17 <span>·</span> ROTEIRO DE CONSULTA</div>
+        <div class="cap-kicker">CAPÍTULO 18 <span>·</span> ROTEIRO DE CONSULTA</div>
         <h2>ANAMNESE</h2>
         <p class="cap-sub">Anamnese e exame por sistemas.</p>
       </div>
@@ -688,10 +606,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-emergencias-terapeutica/" target="_blank" rel="noopener" aria-label="Abrir Emergências">
       <div class="cap-prev" style="--tinge:#1c1817">
         <img class="prev" src="previas/emergencias-terapeutica.jpg" alt="Prévia de Emergências" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">18</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">19</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 18 <span>·</span> SALA VERMELHA</div>
+        <div class="cap-kicker">CAPÍTULO 19 <span>·</span> SALA VERMELHA</div>
         <h2>EMERGÊNCIAS</h2>
         <p class="cap-sub">Urgência por cenário clínico.</p>
       </div>
@@ -705,10 +623,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-reidratacao-pediatrica/" target="_blank" rel="noopener" aria-label="Abrir Reidratação">
       <div class="cap-prev" style="--tinge:#161e20">
         <img class="prev" src="previas/reidratacao-pediatrica.jpg" alt="Prévia de Reidratação" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">19</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">20</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 19 <span>·</span> FLUIDOTERAPIA</div>
+        <div class="cap-kicker">CAPÍTULO 20 <span>·</span> FLUIDOTERAPIA</div>
         <h2>REIDRATAÇÃO</h2>
         <p class="cap-sub">Do plano A ao C, com número.</p>
       </div>
@@ -722,10 +640,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-infoswb/" target="_blank" rel="noopener" aria-label="Abrir infosWB">
       <div class="cap-prev" style="--tinge:#161b14">
         <img class="prev" src="previas/infoswb.jpg" alt="Prévia de infosWB" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">20</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">21</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 20 <span>·</span> COMPÊNDIO</div>
+        <div class="cap-kicker">CAPÍTULO 21 <span>·</span> COMPÊNDIO</div>
         <h2>INFOSWB</h2>
         <p class="cap-sub">A referência de bolso.</p>
       </div>
@@ -739,10 +657,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-orientacoes-aos-pais/" target="_blank" rel="noopener" aria-label="Abrir Orientações aos Pais">
       <div class="cap-prev" style="--tinge:#182132">
         <img class="prev" src="previas/orientacoes-aos-pais.jpg" alt="Prévia de Orientações aos Pais" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">21</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">22</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 21 <span>·</span> ALTA E RETORNO</div>
+        <div class="cap-kicker">CAPÍTULO 22 <span>·</span> ALTA E RETORNO</div>
         <h2>ORIENTAÇÕES AOS PAIS</h2>
         <p class="cap-sub">A consulta continua em casa.</p>
       </div>
@@ -756,10 +674,10 @@ document.addEventListener("keydown",function(e){
     <a class="cap-hit" href="https://iagochaves3-cell.github.io/site-sitegpts-30/" target="_blank" rel="noopener" aria-label="Abrir Portal do Acervo">
       <div class="cap-prev" style="--tinge:#1a1e23">
         <img class="prev" src="previas/sitegpts-30.jpg" alt="Prévia de Portal do Acervo" loading="lazy" width="720" height="450">
-        <span class="cap-num"><span class="n">22</span><span class="de">/22</span></span>
+        <span class="cap-num"><span class="n">23</span><span class="de">/23</span></span>
       </div>
       <div class="cap-corpo">
-        <div class="cap-kicker">CAPÍTULO 22 <span>·</span> BIBLIOTECA</div>
+        <div class="cap-kicker">CAPÍTULO 23 <span>·</span> BIBLIOTECA</div>
         <h2>PORTAL DO ACERVO</h2>
         <p class="cap-sub">O mapa de todos os endereços.</p>
       </div>
@@ -779,7 +697,7 @@ document.addEventListener("keydown",function(e){
   </div>
   <div>
     <h4>Ferramentas</h4>
-    <p>22 projetos independentes, cada um com endereço próprio e atualização contínua.</p>
+    <p>23 projetos independentes, cada um com endereço próprio e atualização contínua.</p>
   </div>
   <div>
     <h4>Contato</h4>
